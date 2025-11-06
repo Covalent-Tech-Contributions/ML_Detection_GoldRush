@@ -1,0 +1,13 @@
+.env
+node_modules
+security_data
+anomaly_timeline.png
+confusion_matrix.png
+feature_importance.png
+roc_curve.png
+precision_recall_curve.png
+statistics_report.txt
+security_dashboard.png
+predictions_security_data_final_1762429570469.json
+models
+ML_PROJECT_SUMMARY.md

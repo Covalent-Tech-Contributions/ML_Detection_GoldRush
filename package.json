@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@covalenthq/client-sdk": "^2.3.5",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.2.3"
+  }
+}
